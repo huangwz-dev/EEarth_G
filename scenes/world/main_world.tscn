@@ -1,0 +1,81 @@
+[gd_scene load_steps=8 format=3 uid="uid://c5yqm8xkqvn6u"]
+
+[ext_resource type="Script" path="res://scripts/managers/game_manager.gd" id="1_main"]
+[ext_resource type="Script" path="res://scripts/systems/camera_controller.gd" id="2_camera"]
+[ext_resource type="PackedScene" uid="uid://bk7h3q2x8vjp1" path="res://scenes/units/test_unit.tscn" id="3_unit"]
+[ext_resource type="Script" path="res://scripts/systems/selection_manager.gd" id="4_selection"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+size = Vector2(100, 100)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
+albedo_color = Color(0.3, 0.5, 0.2, 1)
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_ground"]
+
+[node name="MainWorld" type="Node3D"]
+script = ExtResource("1_main")
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+mesh = SubResource("PlaneMesh_ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_ground")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D"]
+shape = SubResource("WorldBoundaryShape3D_ground")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, -0.75, 0.433013, 0, 20, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 15, 15)
+projection = 1
+size = 20.0
+script = ExtResource("2_camera")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+
+[node name="SelectionManager" type="Node" parent="."]
+script = ExtResource("4_selection")
+
+[node name="Units" type="Node3D" parent="."]
+
+[node name="TestUnit1" parent="Units" instance=ExtResource("3_unit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+
+[node name="TestUnit2" parent="Units" instance=ExtResource("3_unit")]
+
+[node name="TestUnit3" parent="Units" instance=ExtResource("3_unit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+
+[node name="Buildings" type="Node3D" parent="."]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="ResourceDisplay" type="HBoxContainer" parent="UI"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 400.0
+offset_bottom = 60.0
+
+[node name="FoodLabel" type="Label" parent="UI/ResourceDisplay"]
+layout_mode = 2
+theme_type_variation = &"HeaderLarge"
+text = "Food: 500"
+
+[node name="WoodLabel" type="Label" parent="UI/ResourceDisplay"]
+layout_mode = 2
+theme_type_variation = &"HeaderLarge"
+text = "Wood: 300"
+
+[node name="GoldLabel" type="Label" parent="UI/ResourceDisplay"]
+layout_mode = 2
+theme_type_variation = &"HeaderLarge"
+text = "Gold: 200"
+
+[node name="SelectionBox" type="Panel" parent="UI"]
+visible = false
+offset_right = 100.0
+offset_bottom = 100.0

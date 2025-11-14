@@ -1,0 +1,208 @@
+{
+  "units": [
+    {
+      "id": "clubman",
+      "name": "Clubman",
+      "era": "prehistoric",
+      "type": "infantry",
+      "cost": {
+        "food": 50,
+        "wood": 0,
+        "gold": 0
+      },
+      "stats": {
+        "health": 100,
+        "attack": 5,
+        "defense": 0,
+        "speed": 1.5,
+        "range": 1,
+        "attack_speed": 1.0,
+        "line_of_sight": 10
+      },
+      "build_time": 15,
+      "population": 1,
+      "strong_against": ["wildlife"],
+      "weak_against": ["spearman", "cavalry"],
+      "upgrades": ["axeman"]
+    },
+    {
+      "id": "spearman",
+      "name": "Spearman",
+      "era": "stone_age",
+      "type": "infantry",
+      "cost": {
+        "food": 60,
+        "wood": 20,
+        "gold": 0
+      },
+      "stats": {
+        "health": 120,
+        "attack": 8,
+        "defense": 2,
+        "speed": 1.4,
+        "range": 1,
+        "attack_speed": 1.2,
+        "line_of_sight": 12
+      },
+      "build_time": 20,
+      "population": 1,
+      "strong_against": ["cavalry", "clubman"],
+      "weak_against": ["archer", "swordsman"],
+      "upgrades": ["pikeman"]
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "era": "stone_age",
+      "type": "ranged",
+      "cost": {
+        "food": 50,
+        "wood": 40,
+        "gold": 0
+      },
+      "stats": {
+        "health": 80,
+        "attack": 6,
+        "defense": 0,
+        "speed": 1.6,
+        "range": 8,
+        "attack_speed": 2.0,
+        "line_of_sight": 14
+      },
+      "build_time": 25,
+      "population": 1,
+      "strong_against": ["infantry", "spearman"],
+      "weak_against": ["cavalry", "siege"],
+      "upgrades": ["crossbowman", "longbowman"]
+    },
+    {
+      "id": "cavalry",
+      "name": "Cavalry",
+      "era": "bronze_age",
+      "type": "cavalry",
+      "cost": {
+        "food": 80,
+        "wood": 0,
+        "gold": 60
+      },
+      "stats": {
+        "health": 150,
+        "attack": 12,
+        "defense": 3,
+        "speed": 2.5,
+        "range": 1,
+        "attack_speed": 1.5,
+        "line_of_sight": 15
+      },
+      "build_time": 30,
+      "population": 2,
+      "strong_against": ["archer", "ranged"],
+      "weak_against": ["spearman", "pikeman"],
+      "upgrades": ["knight", "heavy_cavalry"]
+    },
+    {
+      "id": "catapult",
+      "name": "Catapult",
+      "era": "bronze_age",
+      "type": "siege",
+      "cost": {
+        "food": 0,
+        "wood": 150,
+        "gold": 100
+      },
+      "stats": {
+        "health": 100,
+        "attack": 50,
+        "defense": 0,
+        "speed": 0.8,
+        "range": 15,
+        "attack_speed": 5.0,
+        "line_of_sight": 16
+      },
+      "build_time": 60,
+      "population": 3,
+      "strong_against": ["buildings", "infantry_groups"],
+      "weak_against": ["cavalry", "fast_units"],
+      "upgrades": ["trebuchet", "cannon"],
+      "special": {
+        "splash_damage": true,
+        "splash_radius": 3
+      }
+    },
+    {
+      "id": "fishing_boat",
+      "name": "Fishing Boat",
+      "era": "stone_age",
+      "type": "naval_economic",
+      "cost": {
+        "food": 0,
+        "wood": 100,
+        "gold": 0
+      },
+      "stats": {
+        "health": 80,
+        "attack": 0,
+        "defense": 0,
+        "speed": 1.2,
+        "range": 0,
+        "line_of_sight": 12
+      },
+      "build_time": 30,
+      "population": 1,
+      "special": {
+        "gathers_food": true,
+        "gather_rate": 1.0
+      }
+    },
+    {
+      "id": "warship",
+      "name": "War Galley",
+      "era": "bronze_age",
+      "type": "naval_military",
+      "cost": {
+        "food": 0,
+        "wood": 200,
+        "gold": 100
+      },
+      "stats": {
+        "health": 300,
+        "attack": 20,
+        "defense": 5,
+        "speed": 1.5,
+        "range": 12,
+        "attack_speed": 2.0,
+        "line_of_sight": 18
+      },
+      "build_time": 45,
+      "population": 3,
+      "strong_against": ["naval_units", "coastal_buildings"],
+      "weak_against": ["submarines", "aircraft"],
+      "upgrades": ["frigate", "battleship"]
+    },
+    {
+      "id": "biplane",
+      "name": "Biplane",
+      "era": "ww1",
+      "type": "aircraft",
+      "cost": {
+        "food": 0,
+        "wood": 100,
+        "gold": 200
+      },
+      "stats": {
+        "health": 120,
+        "attack": 15,
+        "defense": 0,
+        "speed": 4.0,
+        "range": 6,
+        "attack_speed": 1.5,
+        "line_of_sight": 25
+      },
+      "build_time": 50,
+      "population": 2,
+      "strong_against": ["infantry", "light_vehicles"],
+      "weak_against": ["anti_air", "fighters"],
+      "upgrades": ["fighter_plane"]
+    }
+  ]
+}

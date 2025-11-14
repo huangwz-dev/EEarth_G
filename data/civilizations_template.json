@@ -1,0 +1,208 @@
+{
+  "civilizations": [
+    {
+      "id": "egyptian",
+      "name": "Egyptian",
+      "region": "North Africa",
+      "era_start": "stone_age",
+      "bonuses": {
+        "farming": 1.15,
+        "building_speed": 1.1,
+        "priest_power": 1.2
+      },
+      "unique_units": [
+        {
+          "id": "war_chariot",
+          "replaces": "cavalry",
+          "bonus": "Faster and cheaper than standard cavalry"
+        },
+        {
+          "id": "pharaoh",
+          "type": "hero",
+          "bonus": "Boosts nearby units"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "pyramid",
+          "replaces": "temple",
+          "bonus": "Stores more gold, provides population"
+        }
+      ],
+      "special_tech": [
+        "Irrigation: Farms produce 20% more food",
+        "Papyrus: Research 15% faster"
+      ]
+    },
+    {
+      "id": "greek",
+      "name": "Greek",
+      "region": "Southern Europe",
+      "era_start": "bronze_age",
+      "bonuses": {
+        "naval_units": 1.2,
+        "infantry_defense": 1.15,
+        "research_speed": 1.1
+      },
+      "unique_units": [
+        {
+          "id": "hoplite",
+          "replaces": "spearman",
+          "bonus": "Higher defense, formation bonus"
+        },
+        {
+          "id": "trireme",
+          "replaces": "war_galley",
+          "bonus": "Faster and more durable"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "acropolis",
+          "replaces": "fortress",
+          "bonus": "Trains units faster, better defense"
+        }
+      ],
+      "special_tech": [
+        "Phalanx: Infantry gains formation bonus",
+        "Philosophy: All technologies cost less"
+      ]
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese",
+      "region": "East Asia",
+      "era_start": "stone_age",
+      "bonuses": {
+        "population_capacity": 1.2,
+        "gunpowder_units": 1.15,
+        "wonder_construction": 1.3
+      },
+      "unique_units": [
+        {
+          "id": "chu_ko_nu",
+          "replaces": "crossbowman",
+          "bonus": "Fires multiple bolts"
+        },
+        {
+          "id": "fire_lance",
+          "type": "gunpowder_infantry",
+          "bonus": "Early gunpowder unit"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "great_wall",
+          "type": "defensive",
+          "bonus": "Cheap walls with high HP"
+        }
+      ],
+      "special_tech": [
+        "Gunpowder: Unlock gunpowder units early",
+        "Silk Road: Trade generates more gold"
+      ]
+    },
+    {
+      "id": "roman",
+      "name": "Roman",
+      "region": "Southern Europe",
+      "era_start": "bronze_age",
+      "bonuses": {
+        "infantry_attack": 1.2,
+        "building_durability": 1.15,
+        "road_movement": 1.3
+      },
+      "unique_units": [
+        {
+          "id": "legionary",
+          "replaces": "swordsman",
+          "bonus": "Can build roads and fortifications"
+        },
+        {
+          "id": "ballista",
+          "replaces": "catapult",
+          "bonus": "Better vs units, less vs buildings"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "colosseum",
+          "type": "special",
+          "bonus": "Increases population limit"
+        }
+      ],
+      "special_tech": [
+        "Roman Engineering: Buildings cost less stone",
+        "Legion: Infantry trained 25% faster"
+      ]
+    },
+    {
+      "id": "viking",
+      "name": "Viking",
+      "region": "Northern Europe",
+      "era_start": "dark_age",
+      "bonuses": {
+        "naval_speed": 1.25,
+        "infantry_hp": 1.15,
+        "raid_bonus": 1.3
+      },
+      "unique_units": [
+        {
+          "id": "berserker",
+          "replaces": "infantry",
+          "bonus": "Regenerates health slowly"
+        },
+        {
+          "id": "longship",
+          "replaces": "warship",
+          "bonus": "Can transport units and attack"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "mead_hall",
+          "replaces": "barracks",
+          "bonus": "Infantry costs less food"
+        }
+      ],
+      "special_tech": [
+        "Seafaring: Ships cost 20% less",
+        "Berserkergang: Infantry attack increases"
+      ]
+    },
+    {
+      "id": "british",
+      "name": "British",
+      "region": "Western Europe",
+      "era_start": "medieval",
+      "bonuses": {
+        "archers": 1.2,
+        "naval_range": 1.15,
+        "empire_expansion": 1.1
+      },
+      "unique_units": [
+        {
+          "id": "longbowman",
+          "replaces": "archer",
+          "bonus": "Extended range and damage"
+        },
+        {
+          "id": "man_of_war",
+          "replaces": "frigate",
+          "bonus": "More cannons and HP"
+        }
+      ],
+      "unique_buildings": [
+        {
+          "id": "stock_exchange",
+          "type": "economic",
+          "bonus": "Generates gold over time"
+        }
+      ],
+      "special_tech": [
+        "Yeoman: Archers gain +2 range",
+        "Colonial Trade: Resources from trade posts"
+      ]
+    }
+  ]
+}
